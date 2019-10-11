@@ -1,5 +1,3 @@
-## Integration
-
 ### 1. Install Material Theme Util package
 
 ### 2. Import the following stylesheets in
