@@ -1,6 +1,3 @@
----
----
-
 ### Package Versioning
 
 - Angular CLI: 8.1.3
