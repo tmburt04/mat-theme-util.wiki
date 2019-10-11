@@ -1,5 +1,3 @@
-## Additional Features
-
 ### Color Extensions
 
 | class           | Function                                                                         |
